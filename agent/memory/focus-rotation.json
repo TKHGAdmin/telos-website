@@ -1,0 +1,8 @@
+{
+  "lastRunDate": "2026-12-03",
+  "lastFocusIndex": 1,
+  "nextFocusIndex": 2,
+  "focusAreas": ["functional", "visual-ux", "performance", "security"],
+  "rotationRule": "increment lastFocusIndex by 1 mod 4 after each run",
+  "notes": "Bootstrap run: computed today's index from day-of-year % 4 (337 % 4 = 1 → visual-ux). Thereafter, increment from lastFocusIndex each day."
+}
