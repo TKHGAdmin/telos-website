@@ -1,0 +1,13 @@
+{
+  "today": {
+    "date": "2026-12-05",
+    "focus": "security",
+    "dayIndex": 3
+  },
+  "tomorrow": {
+    "focus": "functional",
+    "dayIndex": 0
+  },
+  "rotation": ["functional", "visual-ux", "performance", "security"],
+  "notes": "First run. Day index derived from day-of-year mod 4 (2026-12-05 = day 339; 339 % 4 = 3 = security). Future runs should increment dayIndex (mod 4) and set today.focus = rotation[dayIndex]."
+}
