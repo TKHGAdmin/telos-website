@@ -1,0 +1,7 @@
+{
+  "lastRun": "2026-12-06",
+  "lastFocus": "Functional",
+  "nextFocus": "Visual/UX",
+  "rotation": ["Functional", "Visual/UX", "Performance", "Security"],
+  "notes": "Bootstrap run on 2026-12-06. Rotation advances by one on each run; after Security it wraps to Functional."
+}
