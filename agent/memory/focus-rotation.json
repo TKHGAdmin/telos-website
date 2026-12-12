@@ -1,0 +1,7 @@
+{
+  "lastRunDate": "2026-12-12",
+  "lastFocus": "functional",
+  "nextFocus": "visual-ux",
+  "rotation": ["functional", "visual-ux", "performance", "security"],
+  "notes": "First run bootstrap. Chose functional for Day 1 to produce clean, high-signal findings for trust building."
+}
