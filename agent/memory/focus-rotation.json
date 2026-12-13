@@ -1,0 +1,7 @@
+{
+  "today": "visual",
+  "lastRun": "2026-12-13",
+  "lastFocus": "functional",
+  "rotation": ["functional", "visual", "performance", "security"],
+  "notes": "Updated at end of each run so tomorrow picks up the next focus."
+}
