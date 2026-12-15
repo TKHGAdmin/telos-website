@@ -1,0 +1,7 @@
+{
+  "last_run": "2026-12-15",
+  "last_focus": "security",
+  "next_focus": "functional",
+  "rotation": ["functional", "visual_ux", "performance", "security"],
+  "note": "Rotation by day-of-month mod 4: 0=functional, 1=visual_ux, 2=performance, 3=security. 2026-12-16 -> 16 mod 4 = 0 -> functional."
+}
