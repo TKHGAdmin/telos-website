@@ -22,3 +22,11 @@ Accumulated knowledge across runs. Patterns that work, patterns to avoid.
 
 ## First-run note
 - 2026-12-16: Inaugural run. Started with Functional focus to produce a precise, verifiable first report and establish trust.
+
+## 2026-12-16 run — patterns noticed
+- Redis key lifecycle for `client_email:*` is managed in two files (`dashboard/clients.js` and `dashboard/client-portal.js`); none of the three write paths are in sync. Watch for this split-ownership pattern elsewhere — any key that CLAUDE.md says is "unique enforced" but is written from more than one handler is suspect.
+- Cron handlers (`engagement-check.js`, `weekly-summary.js`) lack idempotency / cooldown keys. When a Visual or Security rotation revisits cron, check the other cron for similar re-send loops.
+- Admin dashboard CRUD modules (`dashboard/*.js`) accept arrays without content validation (empty `tierAccess` saved cleanly). Next Functional pass: scan every POST/PUT for arrays or enums that have no minLength / allowed-value check.
+- `verifyToken` uses non-constant-time compare while `verifyPassword` in the same file uses `timingSafeEqual`. Flagging inconsistency inside a single file is a strong signal of oversight vs. intent. Use that heuristic next time.
+- Push notifications are scaffolded end-to-end but no front-end code calls `pushManager.subscribe()`. Did not report (may be intentional pre-launch), but hold for next rotation — if VAPID keys are set in prod env, feature is misconfigured; if unset, scaffolding is dead code.
+- Service worker fetch handler caches every cross-origin GET indiscriminately. Did not report (P3, non-urgent), hold for a Performance rotation.
