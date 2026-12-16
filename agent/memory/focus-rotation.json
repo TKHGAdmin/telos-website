@@ -1,0 +1,6 @@
+{
+  "today": "functional",
+  "next": "visual",
+  "cycle": ["functional", "visual", "performance", "security"],
+  "lastRun": "2026-12-16"
+}
