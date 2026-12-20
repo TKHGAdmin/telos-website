@@ -1,0 +1,7 @@
+{
+  "lastRun": "2026-12-20",
+  "lastFocus": "functional",
+  "nextFocus": "visual-ux",
+  "rotation": ["functional", "visual-ux", "performance", "security"],
+  "nextIndex": 1
+}
