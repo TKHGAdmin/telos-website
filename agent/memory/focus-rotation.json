@@ -1,0 +1,7 @@
+{
+  "lastRunDate": "2026-12-21",
+  "lastFocus": "functional",
+  "nextFocus": "visual-ux",
+  "rotation": ["functional", "visual-ux", "performance", "security"],
+  "note": "First run (bootstrap). focus-rotation.json was absent; initialized here. Tomorrow should pick visual-ux."
+}
