@@ -1,0 +1,8 @@
+{
+  "todayFocus": "functional",
+  "todayDate": "2026-12-22",
+  "nextFocus": "visual",
+  "nextDate": "2026-12-23",
+  "cycle": ["functional", "visual", "performance", "security"],
+  "updatedAt": "2026-12-22T12:05:00.000Z"
+}
