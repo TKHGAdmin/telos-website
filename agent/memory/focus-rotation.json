@@ -1,0 +1,14 @@
+{
+  "today": {
+    "date": "2026-12-23",
+    "focus": "functional",
+    "index": 0
+  },
+  "next": {
+    "date": "2026-12-24",
+    "focus": "visual-ux",
+    "index": 1
+  },
+  "cycle": ["functional", "visual-ux", "performance", "security"],
+  "_note": "Seeded on first run (2026-12-23). The file was missing, so today's focus was chosen rather than read. Rotate `today` -> `next` each run and advance `next.index` as `(index + 1) % 4`."
+}
