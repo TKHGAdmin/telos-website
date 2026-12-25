@@ -1,0 +1,9 @@
+{
+  "today": "2026-12-25",
+  "today_focus": "Functional",
+  "today_focus_day_mod": 0,
+  "next_focus": "Visual/UX",
+  "next_focus_day_mod": 1,
+  "rotation": ["Functional", "Visual/UX", "Performance", "Security"],
+  "notes": "Scaffolding bootstrapped on 2026-12-25. First run — no prior reports, no decisions log. Rotate before exiting each run."
+}
