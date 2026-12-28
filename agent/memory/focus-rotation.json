@@ -1,0 +1,20 @@
+{
+  "today": {
+    "date": "2026-12-29",
+    "focus": "Visual/UX",
+    "day_index": 1
+  },
+  "tomorrow": {
+    "date": "2026-12-30",
+    "focus": "Performance",
+    "day_index": 2
+  },
+  "last_run": {
+    "date": "2026-12-28",
+    "focus": "Functional",
+    "day_index": 0,
+    "bugs_reported": 5
+  },
+  "rotation": ["Functional", "Visual/UX", "Performance", "Security"],
+  "notes": "Bootstrapped 2026-12-28. Rotation advances by 1 each run. Next focus after 2026-12-28 run: Visual/UX."
+}
