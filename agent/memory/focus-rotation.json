@@ -1,0 +1,7 @@
+{
+  "lastRunDate": "2026-12-29",
+  "lastFocus": "functional",
+  "nextFocus": "visual-ux",
+  "rotation": ["functional", "visual-ux", "performance", "security"],
+  "note": "Rotation seeded by first Terminex run on 2026-12-29. Advance one slot each run; wrap to index 0 after security."
+}
