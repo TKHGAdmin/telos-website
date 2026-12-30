@@ -1,0 +1,7 @@
+{
+  "last_run_date": "2026-12-30",
+  "last_focus": "performance",
+  "next_focus": "security",
+  "rotation": ["functional", "visual", "performance", "security"],
+  "notes": "Rotation advances one step each run. Today (2026-12-30) used performance; next run uses security, then functional, then visual, then back to performance."
+}
