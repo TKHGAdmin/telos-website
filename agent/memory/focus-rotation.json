@@ -1,0 +1,7 @@
+{
+  "last_run_date": "2027-01-01",
+  "last_focus": "Functional",
+  "next_focus": "Visual/UX",
+  "rotation": ["Functional", "Visual/UX", "Performance", "Security"],
+  "notes": "Rotation advances by one slot each run regardless of calendar gap. First run used Functional."
+}
